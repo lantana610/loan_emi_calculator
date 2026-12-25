@@ -1,11 +1,11 @@
-def calculate_emi(principal, annual_interest_rate, mouths):
+def calculate_emi(principal, annual_interest_rate, months):
     """
-    calculate the mouthly EMI.
+    calculate the monthly EMI.
 
 
-    princcipal: laon amount (float)
+    principal: loan amount (float)
     annual_interest_rate: annual rate in percent, e.g. 10 for 10%
-    mouths: loan tenure in mouth (int)
+    months: loan tenure in month (int)
 
     """
     # --- Input Validation ---
@@ -15,17 +15,22 @@ def calculate_emi(principal, annual_interest_rate, mouths):
     if annual_interest_rate < 0:
         raise ValueError("annual rate interest must be greater than 0.")
 
-    if mouths <= 0:
+    if months <= 0:
         raise ValueError("loan tenure must be a positive integer.")
 
-    # --- Convert annual % rate to mouthly decimal rate ---
+    # --- Convert annual % rate to monthly decimal rate ---
 
-    mouthly_rate = annual_interest_rate / 12 / 100
+    monthly_rate = annual_interest_rate / 12 / 100
 
     # --- Handle 0% interest separately (avoid divide by zeros) ---
 
-    if mouthly_rate == 0:
+    if monthly_rate == 0:
         return principal / months
+
+    # --- apply the emi formula ---
+    factor = (1 + monthly_rate) ** months
+    emi = principal * monthly_rate * factor / (factor - 1)
+    return emi
 
     
 
