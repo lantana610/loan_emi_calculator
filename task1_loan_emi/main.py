@@ -1,6 +1,9 @@
+import sys
+from datetime import datetime
 from task1_loan_emi import calculate_emi
 
 def main():
+    print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
     print("Welcome to the EMI Calculator")
     print("=" * 40)
     print("Loan Emi Calculator")

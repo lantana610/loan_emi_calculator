@@ -20,16 +20,16 @@ def write_result(f, label, principal, rate, months):
     except ValueError as error:
         f.write(f"Invalid input: {error}\n\n")
 
-    with open("sample_output.txt", "w") as f:
+with open("sample_output.txt", "w") as f:
 
         # --- Valid test cases ---
-        write_result(f, "Test 1: 100000, 10%, 12 months", 100000, 10, 12)
-        write_result(f, "Test 2: 500000, 8.5%, 60 months", 500000, 8.5, 60)
-        write_result(f, "Test 3: 12000, 0%, 12 months", 12000, 0, 12)
+    write_result(f, "Test 1: 100000, 10%, 12 months", 100000, 10, 12)
+    write_result(f, "Test 2: 500000, 8.5%, 60 months", 500000, 8.5, 60)
+    write_result(f, "Test 3: 12000, 0%, 12 months", 12000, 0, 12)
 
         # --- Invalid test cases (these should show the error message) ---
-        write_result(f, "Test 4: -500, 10%, 12 months (invalid)", -500, 10, 12)
-        write_result(f, "Test 5: 100000, 10%, 0 months (invalid)", 100000, 10, 0)
-        write_result(f, "Test 6: 100000, -5%, 12 months (invalid)", 100000, -5, 12)
+    write_result(f, "Test 4: -500, 10%, 12 months (invalid)", -500, 10, 12)
+    write_result(f, "Test 5: 100000, 10%, 0 months (invalid)", 100000, 10, 0)
+    write_result(f, "Test 6: 100000, -5%, 12 months (invalid)", 100000, -5, 12)
 
-    print("sample_output.txt created successfully.")
+print("sample_output.txt created successfully.")
