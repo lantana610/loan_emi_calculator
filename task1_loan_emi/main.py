@@ -3,7 +3,7 @@ from task1_loan_emi import calculate_emi
 def main():
     print("Welcome to the EMI Calculator")
     print("=" * 40)
-    print("Loan Emi Calculatgor")
+    print("Loan Emi Calculator")
     print("=" * 40)
 
     while True:
@@ -23,7 +23,6 @@ def main():
             print(f"tenure           : {months} months")
             print(f"monthly EMI      : {emi:,.2f}")
             print(f"Total Payment    : {total_payment:,.2f}")
-            print(f"Total payment    : {total_payment:,.2f}")
             print(f"total interest   :{total_interest:,.2f}")
             break
         except ValueError as error:
