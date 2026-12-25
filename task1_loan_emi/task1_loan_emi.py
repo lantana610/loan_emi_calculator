@@ -17,3 +17,8 @@ if annual_interest_rate < 0:
 
 if mouths <= 0:
     raise ValueError("loan tenure must be a positive integer.")
+
+# --- Convert annual % rate to mouthly decimal rate ---
+
+mouthly_rate = annual_interest_rate / 12 / 100
+
