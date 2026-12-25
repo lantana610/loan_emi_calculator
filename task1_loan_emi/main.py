@@ -17,5 +17,15 @@ def main():
             total_payment = emi * months
             total_interest = total_payment - principal
 
-            
+            print("\n--- Emi Result ---")
+            print(f"Principal amount : {principal:,.2f}")
+            print(f"Annual Rate : {annual_rate:.2f}%")
+            print(f"tenure : {months} months")
+            print(f"monthly EMI : {emi:,.2f}")
+            print(f"Total Payment : {total_payment:,.2f}")
+            print(f"Total payment : {total_payment:,.2f}")
+            print(f"total interest :{total_interest:,.2f}")
+            break
+
+
 
