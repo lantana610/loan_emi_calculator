@@ -32,4 +32,12 @@ EMI = P × R × (1+R)^N / ((1+R)^N − 1)
     Monthly EMI      : 8,791.59
     Total payment    : 105,499.04
     Total interest   : 5,499.04
-    
+
+
+## Test cases
+| Principal | Rate | Months | Result |
+|---|---|---|---|
+| 100000 | 10 | 12 | 8,791.59 |
+| 12000 | 0 | 12 | 1,000.00 |
+| -500 | 10 | 12 | Invalid input error |
+
