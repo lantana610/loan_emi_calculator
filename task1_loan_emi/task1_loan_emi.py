@@ -8,3 +8,12 @@ def calculate_emi(principal, annual_interest_rate, mouths):
     mouths: loan tenure in mouth (int)
 
     """
+# --- Input Validation ---
+if principal <= 0:
+    raise ValueError("principal must be greater than 0.")
+
+if annual_interest_rate < 0:
+    raise ValueError("annual rate interest must be greater than 0.")
+
+if mouths <= 0:
+    raise ValueError("loan tenure must be a positive integer.")
