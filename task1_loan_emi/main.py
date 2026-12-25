@@ -21,35 +21,41 @@ def main():
     original_stdout = sys.stdout
     sys.stdout = Tee(sys.stdout, log_file)
 
-    print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
-    print("Welcome to the EMI Calculator")
-    print("=" * 40)
-    print("Loan Emi Calculator")
-    print("=" * 40)
+    try:
 
-    while True:
-        try:
-            principal = float(input("Enter principal amount: "))
-            annual_rate = float(input("Enter annual interest rate (%): "))
-            months = int(input("Enter loan tenure in months: "))
+        print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
+        print("Welcome to the EMI Calculator")
+        print("=" * 40)
+        print("Loan Emi Calculator")
+        print("=" * 40)
 
-            emi = calculate_emi(principal, annual_rate, months)
+        while True:
+            try:
+                principal = float(input("Enter principal amount: "))
+                annual_rate = float(input("Enter annual interest rate (%): "))
+                months = int(input("Enter loan tenure in months: "))
 
-            total_payment = emi * months
-            total_interest = total_payment - principal
+                emi = calculate_emi(principal, annual_rate, months)
 
-            print("\n--- EMI Result ---")
-            print(f"Principal amount : {principal:,.2f}")
-            print(f"Annual Rate      : {annual_rate:.2f}%")
-            print(f"Tenure           : {months} months")
-            print(f"monthly EMI      : {emi:,.2f}")
-            print(f"Total Payment    : {total_payment:,.2f}")
-            print(f"Total interest   :{total_interest:,.2f}")
-            break
-        except ValueError as error:
-            print(f"Invalid input {error}")
-            print("Please try again. \n")
+                total_payment = emi * months
+                total_interest = total_payment - principal
 
+                print("\n--- EMI Result ---")
+                print(f"Principal amount : {principal:,.2f}")
+                print(f"Annual Rate      : {annual_rate:.2f}%")
+                print(f"Tenure           : {months} months")
+                print(f"monthly EMI      : {emi:,.2f}")
+                print(f"Total Payment    : {total_payment:,.2f}")
+                print(f"Total interest   : {total_interest:,.2f}")
+                break
+            except ValueError as error:
+                print(f"Invalid input {error}")
+                print("Please try again. \n")
+    finally:
+        # always restore stdout and close the file, even if something crashes
+        sys.stdout = original_stdout
+        log_file.close()
+        
 if __name__ == "__main__":
     main()
 
