@@ -24,3 +24,12 @@ EMI = P × R × (1+R)^N / ((1+R)^N − 1)
 - Input validation with retry on invalid input
 - Formatted output with total payment and total interest
 - Built-in self-tests
+
+## Sample output
+    Principal amount : 100,000.00
+    Annual rate      : 10.00%
+    Tenure           : 12 months
+    Monthly EMI      : 8,791.59
+    Total payment    : 105,499.04
+    Total interest   : 5,499.04
+    
