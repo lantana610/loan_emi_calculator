@@ -5,7 +5,7 @@ def calculate_emi(principal, annual_interest_rate, months):
 
     principal: loan amount (float)
     annual_interest_rate: annual rate in percent, e.g. 10 for 10%
-    months: loan tenure in month (int)
+    months: loan tenure in months (int)
 
     """
     # --- Input Validation ---
@@ -13,7 +13,7 @@ def calculate_emi(principal, annual_interest_rate, months):
         raise ValueError("principal must be greater than 0.")
 
     if annual_interest_rate < 0:
-        raise ValueError("annual rate interest must be greater than 0.")
+        raise ValueError("annual interest rate must be greater than 0.")
 
     if months <= 0:
         raise ValueError("loan tenure must be a positive integer.")

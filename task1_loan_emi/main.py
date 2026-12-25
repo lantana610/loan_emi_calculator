@@ -8,7 +8,7 @@ def main():
 
     while True:
         try:
-            principal = float(input("Enter principla amount: "))
+            principal = float(input("Enter principal amount: "))
             annual_rate = float(input("Enter annual interest rate (%): "))
             months = int(input("Enter loan tenure in months: "))
 
@@ -17,13 +17,13 @@ def main():
             total_payment = emi * months
             total_interest = total_payment - principal
 
-            print("\n--- Emi Result ---")
+            print("\n--- EMI Result ---")
             print(f"Principal amount : {principal:,.2f}")
             print(f"Annual Rate      : {annual_rate:.2f}%")
-            print(f"tenure           : {months} months")
+            print(f"Tenure           : {months} months")
             print(f"monthly EMI      : {emi:,.2f}")
             print(f"Total Payment    : {total_payment:,.2f}")
-            print(f"total interest   :{total_interest:,.2f}")
+            print(f"Total interest   :{total_interest:,.2f}")
             break
         except ValueError as error:
             print(f"Invalid input {error}")
