@@ -16,6 +16,11 @@ class Tee:
             s.flush()
 
 def main():
+
+    log_file = open("sample_output.txt", "a")
+    original_stdout = sys.stdout
+    sys.stdout = Tee(sys.stdout, log_file)
+
     print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
     print("Welcome to the EMI Calculator")
     print("=" * 40)
