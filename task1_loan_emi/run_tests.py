@@ -16,3 +16,6 @@ def write_result(f, label, principal, rate, months):
         f.write(f"Monthly EMI      : {emi:,.2f}\n")
         f.write(f"Total Payment    : {total_payment:,.2f}\n")
         f.write(f"Total Interest   : {total_interest:,.2f}\n\n")
+
+    except ValueError as error:
+        f.write(f"Invalid input: {error}\n\n")
