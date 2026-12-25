@@ -2,6 +2,19 @@ import sys
 from datetime import datetime
 from task1_loan_emi import calculate_emi
 
+class Tee:
+    """Send output to both the terminal and a file."""
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, data):
+        for s in self.streams:
+            s.write(data)
+
+    def flush(self):
+        for s in self.streams:
+            s.flush()
+
 def main():
     print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
     print("Welcome to the EMI Calculator")
