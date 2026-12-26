@@ -47,15 +47,18 @@ def main():
                 print(f"monthly EMI      : {emi:,.2f}")
                 print(f"Total Payment    : {total_payment:,.2f}")
                 print(f"Total interest   : {total_interest:,.2f}")
-                break
+
+                
             except ValueError as error:
                 print(f"Invalid input {error}")
                 print("Please try again. \n")
+
+                continue
     finally:
         # always restore stdout and close the file, even if something crashes
         sys.stdout = original_stdout
         log_file.close()
-        
+
 if __name__ == "__main__":
     main()
 
