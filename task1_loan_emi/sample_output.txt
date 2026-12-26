@@ -40,3 +40,45 @@ Tenure           : 12 months
 monthly EMI      : 1,949.74
 Total Payment    : 23,396.91
 Total interest   : 3,396.91
+
+=== Run: 2026-12-26 19:49:35 ===
+Welcome to the EMI Calculator
+========================================
+Loan Emi Calculator
+========================================
+Enter principal amount: Enter annual interest rate (%): Enter loan tenure in months: 
+--- EMI Result ---
+Principal amount : 3,000.00
+Annual Rate      : 10.00%
+Tenure           : 8 months
+monthly EMI      : 389.20
+Total Payment    : 3,113.59
+Total interest   : 113.59
+
+Press Enter to calculate another, or type 'exit' to quit: Enter principal amount: Invalid input could not convert string to float: 'exit'
+Please try again. 
+
+Enter principal amount: Invalid input could not convert string to float: 'q'
+Please try again. 
+
+Enter principal amount: 
+
+Interrupted. Goodbye!
+
+=== Run: 2026-12-26 20:01:27 ===
+Welcome to the EMI Calculator
+========================================
+Loan Emi Calculator
+========================================
+Enter principal amount: Enter annual interest rate (%): Enter loan tenure in months: 
+--- EMI Result ---
+Principal amount : 10,000.00
+Annual Rate      : 10.00%
+Tenure           : 12 months
+monthly EMI      : 879.16
+Total Payment    : 10,549.91
+Total interest   : 549.91
+
+Press Enter to calculate another, or type 'exit' to quit: 
+
+Interrupted. Goodbye!
