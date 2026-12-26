@@ -63,6 +63,8 @@ def main():
                 print("Goodbye!")
                 break
 
+    except KeyboardInterrupt:
+        print("\n\nInterrupted. Goodbye!")
 
     finally:
         # always restore stdout and close the file, even if something crashes
