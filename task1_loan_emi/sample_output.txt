@@ -1,33 +1,42 @@
-=== Test 1: 100000, 10%, 12 months ===
+
+=== Run: 2026-12-26 13:35:10 ===
+Welcome to the EMI Calculator
+========================================
+Loan Emi Calculator
+========================================
+Enter principal amount: Enter annual interest rate (%): Enter loan tenure in months: 
+--- EMI Result ---
 Principal amount : 100,000.00
 Annual Rate      : 10.00%
 Tenure           : 12 months
-Monthly EMI      : 8,791.59
+monthly EMI      : 8,791.59
 Total Payment    : 105,499.06
-Total Interest   : 5,499.06
+Total interest   : 5,499.06
 
-=== Test 2: 500000, 8.5%, 60 months ===
-Principal amount : 500,000.00
-Annual Rate      : 8.50%
-Tenure           : 60 months
-Monthly EMI      : 10,258.27
-Total Payment    : 615,495.94
-Total Interest   : 115,495.94
+=== Run: 2026-12-26 13:35:53 ===
+Welcome to the EMI Calculator
+========================================
+Loan Emi Calculator
+========================================
+Enter principal amount: Enter annual interest rate (%): Enter loan tenure in months: 
+--- EMI Result ---
+Principal amount : 5,000.00
+Annual Rate      : 10.00%
+Tenure           : 7 months
+monthly EMI      : 738.29
+Total Payment    : 5,168.05
+Total interest   : 168.05
 
-=== Test 3: 12000, 0%, 12 months ===
-Principal amount : 12,000.00
-Annual Rate      : 0.00%
+=== Run: 2026-12-26 13:37:36 ===
+Welcome to the EMI Calculator
+========================================
+Loan Emi Calculator
+========================================
+Enter principal amount: Enter annual interest rate (%): Enter loan tenure in months: 
+--- EMI Result ---
+Principal amount : 20,000.00
+Annual Rate      : 30.00%
 Tenure           : 12 months
-Monthly EMI      : 1,000.00
-Total Payment    : 12,000.00
-Total Interest   : 0.00
-
-=== Test 4: -500, 10%, 12 months (invalid) ===
-Invalid input: principal must be greater than 0.
-
-=== Test 5: 100000, 10%, 0 months (invalid) ===
-Invalid input: loan tenure must be a positive integer.
-
-=== Test 6: 100000, -5%, 12 months (invalid) ===
-Invalid input: annual interest rate must be greater than 0.
-
+monthly EMI      : 1,949.74
+Total Payment    : 23,396.91
+Total interest   : 3,396.91
