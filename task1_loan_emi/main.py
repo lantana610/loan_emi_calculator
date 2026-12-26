@@ -54,6 +54,16 @@ def main():
                 print("Please try again. \n")
 
                 continue
+             # --- ask whether to continue ---
+            choice = input(
+                "\nPress Enter to calculate another, or type 'exit' to quit: "
+            ).strip().lower()
+
+            if choice in ("exit", "quit", "q", "no", "n"):
+                print("Goodbye!")
+                break
+
+
     finally:
         # always restore stdout and close the file, even if something crashes
         sys.stdout = original_stdout
